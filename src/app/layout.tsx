@@ -59,20 +59,11 @@ export const metadata: Metadata = {
     siteName: profileData.brandMark,
     title: `${profileData.displayName} — ${profileData.headline}`,
     description: profileData.heroIntro,
-    images: [
-      {
-        url: profileData.portrait.src,
-        width: profileData.portrait.width,
-        height: profileData.portrait.height,
-        alt: profileData.portrait.alt,
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${profileData.displayName} — ${profileData.roleTag}`,
     description: profileData.heroIntro,
-    images: [profileData.portrait.src],
   },
   robots: {
     index: true,
