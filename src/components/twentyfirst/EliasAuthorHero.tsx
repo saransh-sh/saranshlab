@@ -1285,7 +1285,8 @@ export function EliasAuthorHero({
                         width={profileData.portrait.width}
                         height={profileData.portrait.height}
                         fetchPriority="high"
-                        decoding="async"
+                        loading="eager"
+                        decoding="sync"
                         className="ea-portrait-img"
                       />
                       <div className="ea-portrait-badge" aria-hidden="true">
@@ -1310,7 +1311,8 @@ export function EliasAuthorHero({
                           alt=""
                           width={profileData.portrait.width}
                           height={profileData.portrait.height}
-                          decoding="async"
+                          loading="eager"
+                          decoding="sync"
                           className="ea-portrait-img ea-ink-portrait"
                         />
                       </m.div>

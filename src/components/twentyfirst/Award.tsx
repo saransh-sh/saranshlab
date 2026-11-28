@@ -75,7 +75,7 @@ function LaurelWreath({ engaged }: { engaged: boolean }) {
   return (
     <svg
       className={cn(
-        'pointer-events-none absolute top-1/2 left-1/2 h-[106%] w-[106%] -translate-x-1/2 -translate-y-1/2',
+        'pointer-events-none absolute top-1/2 left-1/2 h-full w-full -translate-x-1/2 -translate-y-1/2',
         'fill-[#96D7FF]/18 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]',
         'group-hover:fill-[#96D7FF]/28 group-hover:scale-[1.03]',
         engaged && 'fill-[#96D7FF]/30 scale-[1.03]',

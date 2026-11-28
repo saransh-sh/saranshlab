@@ -297,7 +297,7 @@
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid rgba(150, 215, 255, 0.24);
-  background: rgba(10, 16, 32, 0.72);
+  background: #0a1020;
   box-shadow:
     0 28px 70px -22px rgba(5, 7, 13, 0.95),
     0 0 0 1px rgba(255, 255, 255, 0.06),
@@ -882,12 +882,12 @@
     font-size: calc(184 * var(--ea-u));
   }
 
-  /* Tuned for "SHARMA." (7 chars) right-aligned cleanly below the carousel */
+  /* Tuned for "SHARMA." (7 chars) cleanly occupying the corridor below carousel and right of portrait */
   .ea-hero .ea-name-last {
-    top: calc(var(--ea-last-top) - 0.12em);
-    right: -0.02em;
+    top: calc(var(--ea-top) + 228 * var(--ea-u));
+    right: -0.015em;
     margin: 0;
-    font-size: calc(174 * var(--ea-u));
+    font-size: calc(102 * var(--ea-u));
   }
 
   .ea-hero .ea-portrait-frame {

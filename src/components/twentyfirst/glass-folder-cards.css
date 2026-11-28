@@ -279,6 +279,17 @@ canvas.gf-sheet-art[data-ready] {
   background: linear-gradient(180deg, rgba(5, 7, 13, 0.72) 0%, rgba(5, 7, 13, 0.18) 38%, rgba(5, 7, 13, 0) 65%);
   box-shadow: inset 0 0 0 1px rgba(150, 215, 255, 0.22);
   pointer-events: none;
+  transition: background 0.55s var(--gf-ease);
+}
+
+/* Keep closed folders uniformly dark-glass cohesive (no light top strips peeking above pocket notch) */
+.gf-root:not([data-open]) .gf-sheet--art .gf-sheet-art[data-ready],
+.gf-root:not([data-open]) .gf-sheet--art img.gf-sheet-art {
+  filter: brightness(0.28) saturate(0.75);
+}
+
+.gf-root:not([data-open]) .gf-sheet--art::after {
+  background: linear-gradient(180deg, rgba(5, 7, 13, 0.88) 0%, rgba(5, 7, 13, 0.52) 48%, rgba(5, 7, 13, 0.24) 100%);
 }
 
 .gf-sheet-head {

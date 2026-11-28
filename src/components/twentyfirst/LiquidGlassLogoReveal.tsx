@@ -79,8 +79,8 @@ export interface LiquidGlassLogoRevealProps
 
 export type GlassIconRevealProps = LiquidGlassLogoRevealProps;
 
-/** Bespoke geometric SS monogram SVG for SARANSH.SYS. */
-export const SARANSH_MONOGRAM_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+/** Bespoke geometric SS monogram SVG for SARANSH.SYS with optical breathing room inside bevel. */
+export const SARANSH_MONOGRAM_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 156 156" fill="none">
   <path d="M55 24H33C25.268 24 19 30.268 19 38C19 45.732 25.268 52 33 52H42C49.732 52 56 58.268 56 66C56 73.732 49.732 80 42 80H20" stroke="#96D7FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M108 48H86C78.268 48 72 54.268 72 62C72 69.732 78.268 76 86 76H95C102.732 76 109 82.268 109 90C109 97.732 102.732 104 95 104H73" stroke="#F5F7FC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="106" cy="28" r="5.5" fill="#1E3CC8" />
@@ -132,8 +132,8 @@ const LOOKS: Record<GlassRevealLook, GlassRevealSettings> = {
   light: DEFAULT_SETTINGS,
   dark: {
     ...DEFAULT_SETTINGS,
-    logoScale: 0.72,
-    finalScale: 1,
+    logoScale: 0.56,
+    finalScale: 0.78,
     iconPlate: true,
     halo: 1,
     shadow: 0,

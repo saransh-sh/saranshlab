@@ -190,8 +190,8 @@ export function IntroSequence({
           plateColor="#0A1020"
           logoColor="#96D7FF"
           tileSize={232}
-          logoScale={0.72}
-          finalScale={0.94}
+          logoScale={0.56}
+          finalScale={0.78}
           loop={false}
           speed={1.2}
           replayKey={manualReplayCount}
