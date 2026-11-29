@@ -44,7 +44,7 @@ export interface ProfileData {
 }
 
 export const profileData: ProfileData = {
-  brandMark: 'SARANSH.SYS',
+  brandMark: 'SARANSHLAB',
   shortName: 'SARANSH',
   fullName: 'SARANSH SHARMA',
   displayName: 'Saransh Sharma',

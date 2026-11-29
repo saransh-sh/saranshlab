@@ -445,7 +445,7 @@ export function SterlingGateNav({ onReplayIntro, className }: SterlingGateNavPro
                     <circle cx="48" cy="17" r="2.4" fill="#1E3CC8" />
                   </svg>
                   <span className="sg-logo-text">
-                    SARANSH<span className="sg-logo-suffix">.SYS</span>
+                    SARANSH<span className="sg-logo-suffix">LAB</span>
                   </span>
                 </a>
 
