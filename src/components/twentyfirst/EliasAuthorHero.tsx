@@ -571,7 +571,7 @@ function AuthorIntro() {
           <React.Fragment key={role}>
             {idx > 0 && (
               <span aria-hidden="true" className="text-[#96D7FF]">
-                /
+                ·
               </span>
             )}
             <span>{role}</span>
@@ -657,7 +657,7 @@ function SocialLinks() {
               animate={started ? { opacity: 1 } : undefined}
               transition={enter(idx * 2 - 1)}
             >
-              /
+              ·
             </m.li>
           )}
           <m.li
@@ -820,7 +820,7 @@ function TomorrowLetter() {
                 {visibleText}
                 {phase === 'typing' && !reduced && <span className="ea-letter-caret" />}
               </p>
-              <p className="ea-letter-meta">Dispatch 01 / 01 · Indore, IN</p>
+              <p className="ea-letter-meta">Indore, India</p>
             </m.div>
           ) : (
             <m.div

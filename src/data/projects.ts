@@ -36,7 +36,7 @@ export const projects: ProjectItem[] = [
     summary:
       'Rule-based automotive and motorcycle diagnostic system built around a 55-rule knowledge base and deterministic multi-strategy inference.',
     highlights: [
-      '55-rule knowledge base (20 motorcycle, 20 car, 15 maintenance) with TRUE / FALSE / UNKNOWN three-valued working memory',
+      '55-rule knowledge base (20 motorcycle, 20 car, 15 maintenance) with TRUE, FALSE, UNKNOWN three-valued working memory',
       'Multi-pass forward chaining, recursive backward chaining, conflict resolution, and safety-critical escalation',
       '28 passing unit and integration tests across 10 predefined diagnostic scenarios',
     ],

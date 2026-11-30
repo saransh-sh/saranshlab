@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Cpu, Terminal } from 'lucide-react';
+import { Terminal } from 'lucide-react';
 import { arsenalCategories, developerTools } from '@/data/arsenal';
 import { cn } from '@/lib/utils';
 
@@ -32,29 +32,20 @@ export function ArsenalSection() {
       />
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div className="max-w-2xl">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/14 bg-white/[0.04] px-3.5 py-1 font-mono text-[11px] tracking-[0.2em] text-[#96D7FF] uppercase">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#96D7FF]" />
-              05 / Technical Arsenal
-            </div>
+        <div className="max-w-2xl">
+          <p className="mb-4 font-mono text-xs tracking-[0.22em] text-[#96D7FF] uppercase">
+            05 — Stack
+          </p>
 
-            <h2
-              id="arsenal-heading"
-              className="font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl"
-            >
-              Systems, Protocols &amp; Stack.
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#9BA7BB]">
-              Core languages, frameworks, data layers, distributed pipelines, AI workflows, and
-              embedded hardware applied across shipped builds.
-            </p>
-          </div>
-
-          <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/12 bg-[#0A1020]/80 px-3.5 py-1.5 font-mono text-xs text-[#9BA7BB]">
-            <Cpu className="h-3.5 w-3.5 text-[#96D7FF]" />
-            <span>{arsenalCategories.length} Core Domains</span>
-          </div>
+          <h2
+            id="arsenal-heading"
+            className="font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl"
+          >
+            Tools &amp; Stack.
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-[#9BA7BB]">
+            Languages, frameworks, databases, and tooling across backend, web, and hardware work.
+          </p>
         </div>
 
         <div

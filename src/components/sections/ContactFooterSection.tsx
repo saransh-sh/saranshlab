@@ -183,21 +183,20 @@ export function ContactFooterSection({
         className="relative z-20 mx-auto max-w-6xl px-4 pt-24 pb-16 sm:px-6 sm:pt-32 sm:pb-20 lg:px-8"
       >
         <div className="rounded-3xl border border-white/14 bg-[#05070D]/72 p-7 shadow-[0_32px_90px_-30px_rgba(5,7,13,0.95),inset_0_1px_0_rgba(255,255,255,0.12)] sm:p-12 lg:p-14">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/14 bg-white/[0.05] px-3.5 py-1 font-mono text-[11px] tracking-[0.2em] text-[#96D7FF] uppercase">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#96D7FF]" />
-            07 / Contact
-          </div>
+          <p className="font-mono text-xs tracking-[0.22em] text-[#96D7FF] uppercase">
+            07 — Contact
+          </p>
 
           <h2
             id="contact-heading"
-            className="mt-6 max-w-3xl font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.08]"
+            className="mt-4 max-w-3xl font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.08]"
           >
-            Have an Interesting Problem to Solve?
+            Get in Touch.
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#9BA7BB] sm:text-lg">
-            I&apos;m always interested in building meaningful products, exploring new technologies,
-            and collaborating on interesting engineering challenges.
+            Open to internships, backend or full-stack roles, and interesting engineering
+            projects.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-3.5">

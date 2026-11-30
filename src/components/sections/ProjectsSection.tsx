@@ -182,17 +182,17 @@ export function ProjectsSection({
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <p className="font-mono text-xs tracking-[0.22em] text-[#96D7FF] uppercase">
-              03 // Project Archive
+              03 — Projects
             </p>
             <h2
               id="projects-heading"
               className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#F5F7FC] sm:text-4xl lg:text-5xl"
             >
-              Systems Organized by Craft.
+              Selected Work.
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-[#9BA7BB] sm:text-base">
-              Ten builds organized across four engineering folders — from deterministic expert
-              systems and full-stack platforms to WebGL shaders and IoT telemetry prototypes.
+              Ten builds grouped by focus. Open any folder to browse the stack or inspect an
+              individual project.
             </p>
           </div>
 

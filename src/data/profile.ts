@@ -49,7 +49,7 @@ export const profileData: ProfileData = {
   fullName: 'SARANSH SHARMA',
   displayName: 'Saransh Sharma',
   domain: 'https://saranshlab.com',
-  roleTag: 'SOFTWARE ENGINEER / AI BUILDER',
+  roleTag: 'SOFTWARE ENGINEER · AI BUILDER',
   cvTagline: 'FULL-STACK SOFTWARE DEVELOPER | BACKEND & AI APPLICATIONS',
   headline: 'Building Intelligence. Engineering Experiences.',
   heroIntro:

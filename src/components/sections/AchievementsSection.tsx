@@ -98,64 +98,60 @@ export function AchievementsSection() {
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/14 bg-white/[0.04] px-3.5 py-1 font-mono text-[11px] tracking-[0.2em] text-[#96D7FF] uppercase">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#96D7FF]" />
-            06 / Achievements
-          </div>
+          <p className="mb-4 font-mono text-xs tracking-[0.22em] text-[#96D7FF] uppercase">
+            06 — Achievements
+          </p>
 
           <h2
             id="achievements-heading"
             className="font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl"
           >
-            Validated in Competition.
+            Awards &amp; Recognition.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#9BA7BB]">
-            Hackathon victories, national innovation rounds, and prototype selections across AI,
-            software, and hardware-integrated engineering challenges.
+            Hackathons and innovation competitions across software, AI, and IoT prototypes.
           </p>
         </div>
 
         {featuredAchievement && featuredSpec && (
-          <div className="mt-12 rounded-3xl border border-amber-300/30 bg-gradient-to-br from-[#0A1020] via-[#070B16] to-[#1E3CC8]/15 p-2 shadow-[0_24px_80px_-28px_rgba(30,60,200,0.45)]">
-            <div className="grid grid-cols-1 items-center gap-8 rounded-[calc(1.5rem-0.25rem)] border border-white/10 bg-[#05070D]/80 p-6 sm:p-10 lg:grid-cols-12">
-              <div className="lg:col-span-6">
-                <Awards
-                  variant={featuredSpec.variant}
-                  level={featuredSpec.level}
-                  title={featuredSpec.title}
-                  subtitle={featuredSpec.subtitle}
-                  recipient={featuredSpec.recipient}
-                  className="w-full"
-                />
+          <div className="mt-12 grid grid-cols-1 items-center gap-8 rounded-2xl border border-amber-300/25 bg-[#0A1020]/75 p-6 shadow-[0_24px_80px_-28px_rgba(5,7,13,0.9)] sm:p-10 lg:grid-cols-12">
+            <div className="lg:col-span-6">
+              <Awards
+                variant={featuredSpec.variant}
+                level={featuredSpec.level}
+                title={featuredSpec.title}
+                subtitle={featuredSpec.subtitle}
+                recipient={featuredSpec.recipient}
+                className="w-full"
+              />
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold tracking-[0.16em] text-amber-200 uppercase">
+                <Trophy className="h-3.5 w-3.5" />
+                Featured Award
               </div>
 
-              <div className="lg:col-span-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-300/35 bg-amber-400/10 px-3.5 py-1 font-mono text-xs font-semibold tracking-[0.16em] text-amber-200 uppercase">
-                  <Trophy className="h-3.5 w-3.5" />
-                  Featured Recognition
-                </div>
+              <h3 className="mt-3 font-display text-2xl font-bold tracking-tight text-[#F5F7FC] sm:text-4xl">
+                {featuredAchievement.title}
+              </h3>
 
-                <h3 className="mt-4 font-display text-2xl font-bold tracking-tight text-[#F5F7FC] sm:text-4xl">
-                  {featuredAchievement.title}
-                </h3>
-
-                <div className="mt-3 flex flex-wrap items-center gap-3">
-                  <span className="rounded-lg border border-amber-300/35 bg-amber-300/12 px-3 py-1 font-mono text-xs font-semibold text-amber-200">
-                    {featuredAchievement.result}
+              <div className="mt-3 flex flex-wrap items-center gap-3">
+                <span className="rounded-lg border border-amber-300/35 bg-amber-300/12 px-3 py-1 font-mono text-xs font-semibold text-amber-200">
+                  {featuredAchievement.result}
+                </span>
+                {featuredAchievement.project && (
+                  <span className="rounded-lg border border-white/14 bg-white/[0.04] px-3 py-1 font-mono text-xs text-[#96D7FF]">
+                    Built: {featuredAchievement.project}
                   </span>
-                  {featuredAchievement.project && (
-                    <span className="rounded-lg border border-[#96D7FF]/30 bg-[#1E3CC8]/20 px-3 py-1 font-mono text-xs text-[#96D7FF]">
-                      Built: {featuredAchievement.project}
-                    </span>
-                  )}
-                </div>
-
-                {featuredAchievement.context && (
-                  <p className="mt-5 text-base leading-relaxed text-[#9BA7BB]">
-                    {featuredAchievement.context}
-                  </p>
                 )}
               </div>
+
+              {featuredAchievement.context && (
+                <p className="mt-5 text-base leading-relaxed text-[#9BA7BB]">
+                  {featuredAchievement.context}
+                </p>
+              )}
             </div>
           </div>
         )}

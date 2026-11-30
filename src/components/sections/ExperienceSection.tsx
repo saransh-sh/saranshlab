@@ -68,20 +68,18 @@ export function ExperienceSection() {
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/14 bg-white/[0.04] px-3.5 py-1 font-mono text-[11px] tracking-[0.2em] text-[#96D7FF] uppercase">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#96D7FF]" />
-            04 / Experience
-          </div>
+          <p className="mb-4 font-mono text-xs tracking-[0.22em] text-[#96D7FF] uppercase">
+            04 — Experience
+          </p>
 
           <h2
             id="experience-heading"
             className="font-display text-3xl font-bold tracking-tight text-[#F5F7FC] sm:text-5xl"
           >
-            Leadership, Shipping &amp; Execution.
+            Experience.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#9BA7BB]">
-            From full-stack product engineering and workflow orchestration to leading university
-            technical operations and live auditorium systems.
+            Product engineering internships, ACM student chapter leadership, and event systems.
           </p>
         </div>
 

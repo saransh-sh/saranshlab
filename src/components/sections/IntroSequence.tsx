@@ -202,13 +202,10 @@ export function IntroSequence({
         />
       )}
 
-      {/* Editorial Brand Identity & Telemetry Caption */}
+      {/* Editorial Brand Identity */}
       <div className="pointer-events-none absolute inset-0 flex flex-col justify-between px-6 py-7 sm:px-10 sm:py-9">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between text-[11px] font-mono tracking-[0.22em] text-[#9BA7BB]/80 uppercase">
-          <span className="inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#96D7FF] shadow-[0_0_10px_#96D7FF]" />
-            <span>{profileData.brandMark}</span>
-          </span>
+          <span>{profileData.brandMark}</span>
           <span className="hidden sm:inline">{profileData.roleTag}</span>
         </div>
 
@@ -224,10 +221,7 @@ export function IntroSequence({
           </p>
         </div>
 
-        <div className="mx-auto flex w-full max-w-6xl items-center justify-between">
-          <span className="font-mono text-[10px] tracking-[0.2em] text-[#9BA7BB]/70 uppercase">
-            LIQUID GLASS // INIT
-          </span>
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-end">
 
           <button
             type="button"
